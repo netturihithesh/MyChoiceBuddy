@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyChoiceBuddy</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header>
+    <div class="logo-container">
+      <img src="images/logo.jpg" alt="MyChoiceBuddy Logo" class="site-logo" />
+      <div class="site-title">
+        <h1>MyChoiceBuddy</h1>
+        <p class="tagline">Smart choices start here.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Filters Section -->
+  <section id="filters">
+    <h2>Find the Perfect Smartphone</h2>
+
+    <div class="budget-inputs">
+      <label for="minBudget">Min Budget (₹)</label>
+      <input type="number" id="minBudget" placeholder="e.g. 10000" />
+      <label for="maxBudget">Max Budget (₹)</label>
+      <input type="number" id="maxBudget" placeholder="e.g. 50000" />
+    </div>
+
+    <div class="preferences">
+      <h3>Select Your Priorities</h3>
+      <label><input type="checkbox" value="camera" /> Camera</label>
+      <label><input type="checkbox" value="battery" /> Battery</label>
+      <label><input type="checkbox" value="performance" /> Performance</label>
+      <label><input type="checkbox" value="display" /> Display</label>
+      <label><input type="checkbox" value="multimedia" /> Multimedia</label>
+      <label><input type="checkbox" value="osExperience" /> OS Experience</label>
+    </div>
+
+    <button id="findPhonesBtn">Find Phones</button>
+  </section>
+
+  <!-- Results Section -->
+  <section id="results">
+    <h2>Top Recommendations</h2>
+    <div id="phoneList" class="phone-list"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 MyChoiceBuddy — Smart Choices for Every Budget</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
